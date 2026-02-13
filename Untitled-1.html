@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jacob Judah LLC | Enterprise IT Consulting</title>
+<meta name="description" content="Jacob Judah LLC provides enterprise IT consulting, ERP transformation, cloud modernization, and digital strategy services.">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/png" href="favicon.png">
+</head>
+
+<body>
+
+<!-- ===== CINEMATIC LOADER ===== -->
+<div id="loader">
+    <div class="loader-content">
+        <h1>Jacob Judah LLC</h1>
+    </div>
+</div>
+
+<!-- GLOBAL BACKGROUND -->
+<div class="global-bg"></div>
+<canvas id="particleCanvas"></canvas>
+
+<!-- NAV -->
+<nav>
+<div class="logo">Jacob Judah <span>LLC</span></div>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#industries">Industries</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+<div class="hero-content">
+<h1 class="hero-title">
+Transforming Enterprises Through Intelligent Digital Solutions
+</h1>
+<p class="hero-sub">
+Jacob Judah LLC delivers ERP, cloud, and enterprise IT transformation services.
+</p>
+<div class="hero-buttons">
+<button class="primary">Explore Services</button>
+<button class="secondary">Contact Us</button>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section id="about" class="reveal depth">
+<div class="container">
+<h2>Building the Digital Enterprise</h2>
+<p>
+We partner with organizations across industries to implement scalable ERP systems and secure digital ecosystems.
+</p>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section id="services" class="reveal">
+<div class="service-block depth">
+<h3>ERP & Digital Transformation</h3>
+<p>Scalable ERP ecosystems aligned with long-term growth.</p>
+</div>
+
+<div class="service-block depth">
+<h3>Cloud & Infrastructure Solutions</h3>
+<p>Modern cloud architecture for resilience and scalability.</p>
+</div>
+
+<div class="service-block depth">
+<h3>Enterprise IT Consulting</h3>
+<p>Strategic advisory for measurable outcomes.</p>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section id="industries" class="reveal">
+<div class="container">
+<h2>Industries We Serve</h2>
+<div class="industry-grid">
+<div class="hover-lift depth">Utilities</div>
+<div class="hover-lift depth">Oil & Gas</div>
+<div class="hover-lift depth">Banking & Finance</div>
+<div class="hover-lift depth">Retail</div>
+<div class="hover-lift depth">Life Sciences</div>
+<div class="hover-lift depth">Manufacturing</div>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section id="contact" class="cta reveal depth">
+<div class="container">
+<h2>Let’s Build Your Digital Future</h2>
+<p>Partner with Jacob Judah LLC to accelerate transformation.</p>
+
+<form class="contact-form" id="contactForm">
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Your Email" required>
+<textarea placeholder="Your Message" required></textarea>
+<button type="submit" class="primary">Send Message</button>
+<p id="form-status"></p>
+</form>
+</div>
+</section>
+
+<footer>
+<div class="footer-content">
+<p>© 2026 Jacob Judah LLC. All Rights Reserved.</p>
+<p>Enterprise IT Consulting | ERP | Cloud | Digital Transformation</p>
+</div>
+</footer>
+
+<script>
+
+/* ===== LOADER ===== */
+window.addEventListener("load", function() {
+    const loader = document.getElementById("loader");
+    setTimeout(() => {
+        loader.classList.add("loader-hide");
+    }, 1300);
+});
+
+/* ===== SMOOTH SCROLL ===== */
+document.querySelectorAll('nav a').forEach(anchor => {
+anchor.addEventListener('click', function (e) {
+e.preventDefault();
+document.querySelector(this.getAttribute('href'))
+.scrollIntoView({ behavior: 'smooth' });
+});
+});
+
+/* ===== SCROLL REVEAL (PERFORMANCE SAFE) ===== */
+const reveals = document.querySelectorAll(".reveal");
+
+const observer = new IntersectionObserver((entries) => {
+entries.forEach(entry => {
+if (entry.isIntersecting) {
+entry.target.classList.add("active");
+}
+});
+}, { threshold: 0.15 });
+
+reveals.forEach(reveal => observer.observe(reveal));
+
+/* ===== PARTICLE BACKGROUND (OPTIMIZED) ===== */
+const canvas = document.getElementById("particleCanvas");
+const ctx = canvas.getContext("2d");
+
+function resizeCanvas(){
+canvas.width = window.innerWidth;
+canvas.height = window.innerHeight;
+}
+resizeCanvas();
+window.addEventListener("resize", resizeCanvas);
+
+let particlesArray = [];
+
+class Particle {
+constructor() {
+this.reset();
+}
+reset(){
+this.x = Math.random() * canvas.width;
+this.y = Math.random() * canvas.height;
+this.size = Math.random() * 2;
+this.speedX = (Math.random() - 0.5) * 0.2;
+this.speedY = (Math.random() - 0.5) * 0.2;
+}
+update() {
+this.x += this.speedX;
+this.y += this.speedY;
+if (this.x < 0 || this.x > canvas.width || this.y < 0 || this.y > canvas.height) {
+this.reset();
+}
+}
+draw() {
+ctx.fillStyle = "rgba(59,130,246,0.4)";
+ctx.beginPath();
+ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+ctx.fill();
+}
+}
+
+function initParticles() {
+particlesArray = [];
+for (let i = 0; i < 90; i++) {
+particlesArray.push(new Particle());
+}
+}
+initParticles();
+
+function animateParticles() {
+ctx.clearRect(0, 0, canvas.width, canvas.height);
+particlesArray.forEach(p => {
+p.update();
+p.draw();
+});
+requestAnimationFrame(animateParticles);
+}
+animateParticles();
+
+/* ===== DEPTH PARALLAX (SMOOTH GPU SAFE) ===== */
+window.addEventListener("scroll", function () {
+const scrollY = window.scrollY;
+
+document.querySelectorAll(".depth").forEach((el, index) => {
+const speed = 0.03 + (index * 0.01);
+el.style.transform = `translate3d(0, ${scrollY * speed}px, 0)`;
+});
+});
+
+/* ===== CONTACT FORM ===== */
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+e.preventDefault();
+const status = document.getElementById("form-status");
+status.innerText = "Message sent successfully!";
+status.style.color = "#3B82F6";
+this.reset();
+});
+
+</script>
+
+</body>
+</html>
