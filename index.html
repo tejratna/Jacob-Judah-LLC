@@ -1,236 +1,184 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Jacob Judah LLC | Enterprise IT Consulting</title>
-<meta name="description" content="Jacob Judah LLC provides enterprise IT consulting, ERP transformation, cloud modernization, and digital strategy services.">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jacob Judah LLC — Enterprise IT Services</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-<link rel="icon" type="image/png" href="favicon.png">
+  <!-- Use Inter (clean enterprise font). If you prefer Ubuntu like Capgemini, swap Inter -> Ubuntu -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- OPTIONAL: if you *must* include that long CSS snippet, put it in vendor.css and load it BEFORE style.css -->
+  <!-- <link rel="stylesheet" href="vendor.css"> -->
+
+  <link rel="stylesheet" href="style.css" />
 </head>
 
 <body>
+  <!-- Top Nav -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Jacob Judah LLC Home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">Jacob Judah <span>LLC</span></span>
+      </a>
 
-<!-- ===== CINEMATIC LOADER ===== -->
-<div id="loader">
-    <div class="loader-content">
-        <h1>Jacob Judah LLC</h1>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </nav>
     </div>
-</div>
+  </header>
 
-<!-- GLOBAL BACKGROUND -->
-<div class="global-bg"></div>
-<canvas id="particleCanvas"></canvas>
+  <!-- Hero -->
+  <main id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy fade-in">
+        <div class="eyebrow">Enterprise IT • ERP • Cloud • Transformation</div>
+        <h1>Transforming enterprises through intelligent digital solutions</h1>
+        <p>
+          Jacob Judah LLC delivers ERP, cloud, and enterprise IT transformation services
+          designed for long‑term business excellence.
+        </p>
 
-<!-- NAV -->
-<nav>
-<div class="logo">Jacob Judah <span>LLC</span></div>
-<ul>
-<li><a href="#home">Home</a></li>
-<li><a href="#about">About</a></li>
-<li><a href="#services">Services</a></li>
-<li><a href="#industries">Industries</a></li>
-<li><a href="#contact">Contact</a></li>
-</ul>
-</nav>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#services">Explore Services</a>
+          <a class="btn btn-secondary" href="#contact">Contact Us</a>
+        </div>
 
-<!-- HERO -->
-<section id="home" class="hero">
-<div class="hero-content">
-<h1 class="hero-title">
-Transforming Enterprises Through Intelligent Digital Solutions
-</h1>
-<p class="hero-sub">
-Jacob Judah LLC delivers ERP, cloud, and enterprise IT transformation services.
-</p>
-<div class="hero-buttons">
-<button class="primary">Explore Services</button>
-<button class="secondary">Contact Us</button>
-</div>
-</div>
-</section>
+        <div class="hero-trust">
+          <span class="trust-pill">Secure delivery</span>
+          <span class="trust-pill">Scalable architecture</span>
+          <span class="trust-pill">Business-led outcomes</span>
+        </div>
+      </div>
 
-<div class="divider"></div>
+      <!-- “Key graphic” area (your own abstract graphic created with CSS/SVG) -->
+      <div class="hero-art fade-in" aria-hidden="true">
+        <div class="art-card">
+          <div class="art-glow"></div>
+          <div class="art-lines"></div>
+          <div class="art-badge">
+            <div class="art-badge-title">Enterprise Ready</div>
+            <div class="art-badge-sub">Cloud • ERP • Data • Security</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
 
-<section id="about" class="reveal depth">
-<div class="container">
-<h2>Building the Digital Enterprise</h2>
-<p>
-We partner with organizations across industries to implement scalable ERP systems and secure digital ecosystems.
-</p>
-</div>
-</section>
+  <!-- About -->
+  <section id="about" class="section section-muted">
+    <div class="container fade-in">
+      <h2>Building the digital enterprise</h2>
+      <p class="lead">
+        Jacob Judah LLC partners with organizations across Utilities, Oil & Gas, Banking,
+        Retail, and Life Sciences to implement scalable ERP systems, optimize business processes,
+        and enable secure digital ecosystems.
+      </p>
 
-<div class="divider"></div>
+      <div class="feature-grid">
+        <div class="feature-card">
+          <h3>Outcome-driven delivery</h3>
+          <p>Roadmaps, governance, and measurable value from day one.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Modern cloud foundations</h3>
+          <p>Secure landing zones, identity, networking, and observability.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Enterprise reliability</h3>
+          <p>Resilient architectures designed for scale, compliance, and performance.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<section id="services" class="reveal">
-<div class="service-block depth">
-<h3>ERP & Digital Transformation</h3>
-<p>Scalable ERP ecosystems aligned with long-term growth.</p>
-</div>
+  <!-- Services -->
+  <section id="services" class="section">
+    <div class="container fade-in">
+      <div class="section-head">
+        <h2>Services</h2>
+        <p class="lead">Strategy, implementation, and continuous optimization for enterprise platforms.</p>
+      </div>
 
-<div class="service-block depth">
-<h3>Cloud & Infrastructure Solutions</h3>
-<p>Modern cloud architecture for resilience and scalability.</p>
-</div>
+      <div class="cards">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">⧉</div>
+          <h3>ERP & Digital Transformation</h3>
+          <p>Scalable ERP ecosystems and enterprise-wide transformation aligned to long-term growth.</p>
+          <a class="card-link" href="#contact">Talk to us →</a>
+        </article>
 
-<div class="service-block depth">
-<h3>Enterprise IT Consulting</h3>
-<p>Strategic advisory for measurable outcomes.</p>
-</div>
-</section>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">☁</div>
+          <h3>Cloud & Infrastructure</h3>
+          <p>Secure cloud architecture and infrastructure modernization for resilience and scalability.</p>
+          <a class="card-link" href="#contact">Talk to us →</a>
+        </article>
 
-<div class="divider"></div>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">◎</div>
+          <h3>Enterprise IT Consulting</h3>
+          <p>Advisory services focused on process optimization, operational excellence, and outcomes.</p>
+          <a class="card-link" href="#contact">Talk to us →</a>
+        </article>
+      </div>
+    </div>
+  </section>
 
-<section id="industries" class="reveal">
-<div class="container">
-<h2>Industries We Serve</h2>
-<div class="industry-grid">
-<div class="hover-lift depth">Utilities</div>
-<div class="hover-lift depth">Oil & Gas</div>
-<div class="hover-lift depth">Banking & Finance</div>
-<div class="hover-lift depth">Retail</div>
-<div class="hover-lift depth">Life Sciences</div>
-<div class="hover-lift depth">Manufacturing</div>
-</div>
-</div>
-</section>
+  <!-- CTA -->
+  <section id="contact" class="cta-band">
+    <div class="container cta-inner fade-in">
+      <div class="cta-text">
+        <h2>Let’s build your digital future</h2>
+        <p>Accelerate transformation, optimize operations, and unlock enterprise-wide innovation.</p>
+      </div>
+      <div class="cta-actions">
+        <a class="btn btn-light" href="mailto:contact@jacobjudah.com">Get in Touch</a>
+        <a class="btn btn-ghost" href="#services">View Services</a>
+      </div>
+    </div>
+  </section>
 
-<div class="divider"></div>
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">Jacob Judah LLC</div>
+        <div class="footer-sub">Enterprise IT Consulting • ERP • Cloud • Digital Transformation</div>
+      </div>
+      <div class="footer-copy">© 2026 Jacob Judah LLC. All Rights Reserved.</div>
+    </div>
+  </footer>
 
-<section id="contact" class="cta reveal depth">
-<div class="container">
-<h2>Let’s Build Your Digital Future</h2>
-<p>Partner with Jacob Judah LLC to accelerate transformation.</p>
+  <script>
+    // Mobile nav
+    const toggle = document.querySelector(".nav-toggle");
+    const nav = document.querySelector(".nav");
+    toggle.addEventListener("click", () => {
+      const open = nav.classList.toggle("open");
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    });
 
-<form class="contact-form" id="contactForm">
-<input type="text" placeholder="Your Name" required>
-<input type="email" placeholder="Your Email" required>
-<textarea placeholder="Your Message" required></textarea>
-<button type="submit" class="primary">Send Message</button>
-<p id="form-status"></p>
-</form>
-</div>
-</section>
-
-<footer>
-<div class="footer-content">
-<p>© 2026 Jacob Judah LLC. All Rights Reserved.</p>
-<p>Enterprise IT Consulting | ERP | Cloud | Digital Transformation</p>
-</div>
-</footer>
-
-<script>
-
-/* ===== LOADER ===== */
-window.addEventListener("load", function() {
-    const loader = document.getElementById("loader");
-    setTimeout(() => {
-        loader.classList.add("loader-hide");
-    }, 1300);
-});
-
-/* ===== SMOOTH SCROLL ===== */
-document.querySelectorAll('nav a').forEach(anchor => {
-anchor.addEventListener('click', function (e) {
-e.preventDefault();
-document.querySelector(this.getAttribute('href'))
-.scrollIntoView({ behavior: 'smooth' });
-});
-});
-
-/* ===== SCROLL REVEAL (PERFORMANCE SAFE) ===== */
-const reveals = document.querySelectorAll(".reveal");
-
-const observer = new IntersectionObserver((entries) => {
-entries.forEach(entry => {
-if (entry.isIntersecting) {
-entry.target.classList.add("active");
-}
-});
-}, { threshold: 0.15 });
-
-reveals.forEach(reveal => observer.observe(reveal));
-
-/* ===== PARTICLE BACKGROUND (OPTIMIZED) ===== */
-const canvas = document.getElementById("particleCanvas");
-const ctx = canvas.getContext("2d");
-
-function resizeCanvas(){
-canvas.width = window.innerWidth;
-canvas.height = window.innerHeight;
-}
-resizeCanvas();
-window.addEventListener("resize", resizeCanvas);
-
-let particlesArray = [];
-
-class Particle {
-constructor() {
-this.reset();
-}
-reset(){
-this.x = Math.random() * canvas.width;
-this.y = Math.random() * canvas.height;
-this.size = Math.random() * 2;
-this.speedX = (Math.random() - 0.5) * 0.2;
-this.speedY = (Math.random() - 0.5) * 0.2;
-}
-update() {
-this.x += this.speedX;
-this.y += this.speedY;
-if (this.x < 0 || this.x > canvas.width || this.y < 0 || this.y > canvas.height) {
-this.reset();
-}
-}
-draw() {
-ctx.fillStyle = "rgba(59,130,246,0.4)";
-ctx.beginPath();
-ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
-ctx.fill();
-}
-}
-
-function initParticles() {
-particlesArray = [];
-for (let i = 0; i < 90; i++) {
-particlesArray.push(new Particle());
-}
-}
-initParticles();
-
-function animateParticles() {
-ctx.clearRect(0, 0, canvas.width, canvas.height);
-particlesArray.forEach(p => {
-p.update();
-p.draw();
-});
-requestAnimationFrame(animateParticles);
-}
-animateParticles();
-
-/* ===== DEPTH PARALLAX (SMOOTH GPU SAFE) ===== */
-window.addEventListener("scroll", function () {
-const scrollY = window.scrollY;
-
-document.querySelectorAll(".depth").forEach((el, index) => {
-const speed = 0.03 + (index * 0.01);
-el.style.transform = `translate3d(0, ${scrollY * speed}px, 0)`;
-});
-});
-
-/* ===== CONTACT FORM ===== */
-document.getElementById("contactForm").addEventListener("submit", function(e) {
-e.preventDefault();
-const status = document.getElementById("form-status");
-status.innerText = "Message sent successfully!";
-status.style.color = "#3B82F6";
-this.reset();
-});
-
-</script>
-
+    // Fade-in on scroll
+    const faders = document.querySelectorAll(".fade-in");
+    const onScroll = () => {
+      faders.forEach(el => {
+        const rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight - 80) el.classList.add("show");
+      });
+    };
+    window.addEventListener("scroll", onScroll);
+    onScroll();
+  </script>
 </body>
 </html>
